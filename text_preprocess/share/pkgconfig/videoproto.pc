@@ -1,0 +1,7 @@
+prefix=/home/mahesh/Desktop/text_preprocessing/text_preprocess
+includedir=${prefix}/include
+
+Name: VideoProto
+Description: Video extension headers
+Version: 2.3.3
+Cflags: -I${includedir}

@@ -1,0 +1,7 @@
+prefix=/home/mahesh/Desktop/text_preprocessing/text_preprocess
+includedir=${prefix}/include
+
+Name: RenderProto
+Description: Render extension headers
+Version: 0.11.1
+Cflags: -I${includedir}

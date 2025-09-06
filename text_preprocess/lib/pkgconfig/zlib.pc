@@ -1,0 +1,13 @@
+prefix=/home/mahesh/Desktop/text_preprocessing/text_preprocess
+exec_prefix=/home/mahesh/Desktop/text_preprocessing/text_preprocess
+libdir=/home/mahesh/Desktop/text_preprocessing/text_preprocess/lib
+sharedlibdir=/home/mahesh/Desktop/text_preprocessing/text_preprocess/lib
+includedir=/home/mahesh/Desktop/text_preprocessing/text_preprocess/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}

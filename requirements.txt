@@ -1,0 +1,12 @@
+ipykernel
+scikit-learn
+numpy
+pandas
+matplotlib
+nltk
+seaborn
+pyLDAvis
+
+
+
+-e .
